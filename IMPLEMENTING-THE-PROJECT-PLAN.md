@@ -1,4 +1,4 @@
-**Deliverables:**
+## **Deliverables:**
 
 [insert] Define specific completed deliverables by the end of the project.
 
@@ -6,7 +6,7 @@
 
 [insert]
 
-**Tasks and Estimated Costs:**
+## **Tasks and Estimated Costs:**
 table
 
-**Milestone Chart**
+## **Milestone Chart:**
