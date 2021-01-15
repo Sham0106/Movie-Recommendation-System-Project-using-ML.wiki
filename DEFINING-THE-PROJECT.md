@@ -1,10 +1,10 @@
 **Project Summary**
 
-Customer: [insert]
+**Customer:** [insert]
 
-Project name: [insert]
+**Project name:** [insert]
 
-Team Members:
+**Team Members:**
 
 [insert Project Manager]
 
@@ -14,7 +14,7 @@ Team Members:
 
 [insert Member Name]
 
-Objectives:
+**Objectives:**
 
 Break out the project goal into more specific objectives
 
