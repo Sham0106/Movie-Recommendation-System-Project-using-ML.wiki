@@ -1,25 +1,15 @@
-**Project Summary**
+## **Project Summary**
 
-**Customer:** [insert]
+**Customer:** 
 
-**Project name:** [insert]
 
-**Team Members:**
+## **Project name:** 
+Movie Recommendation System using Machine Learning
 
-[insert Project Manager]
+## **Team Members:**
 
-[insert Member Name]
+1. SHAMHINIDEVI JAYA BALAN (B031820098)
+2. ANJCHANAA SEENIVASAGAM  (B031910167)
 
-[insert Member Name]
+## **Objectives:**
 
-[insert Member Name]
-
-**Objectives:**
-
-Break out the project goal into more specific objectives
-
-[insert]
-
-[insert]
-
-[insert]
