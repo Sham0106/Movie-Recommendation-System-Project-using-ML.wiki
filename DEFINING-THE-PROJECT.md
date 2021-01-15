@@ -1,6 +1,6 @@
-## **Project Summary**
+## **Project Summary:**
 
-**Customer:** 
+## **Customer:** 
 
 
 ## **Project name:** 
