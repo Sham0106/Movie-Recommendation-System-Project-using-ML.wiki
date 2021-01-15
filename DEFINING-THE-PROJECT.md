@@ -9,8 +9,8 @@ Movie Recommendation System using Machine Learning
 
 ## **Team Members:**
 
-1. SHAMHINIDEVI JAYA BALAN (B031820098)
-2. ANJCHANAA SEENIVASAGAM  (B031910167)
+1. Shamhinidevi Jaya Balan (B031820098)
+2. Anjchanaa Seenivasagam  (B031910167)
 
 ## **Objectives:**
 
