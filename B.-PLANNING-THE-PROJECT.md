@@ -2,10 +2,8 @@
 Gantt Chart is used to represent the Project Management Life Cycle. For our AI project, we used Microsoft Excel to illustrate a Gantt Chart.
 
 The image below is WBS and Gantt Chart of our project:
-
-<img src="img/wbs.jpg" width="100%">
-
-<img src="img/ganttchart.JPG" width="100%">
+![WBS](https://github.com/Sham0106/Movie-Recommendation-System-Project-using-ML/blob/main/Project%20Report/img/wbs.jpg)
+![GANTTCHART](https://github.com/Sham0106/Movie-Recommendation-System-Project-using-ML/blob/main/Project%20Report/img/ganttchart.JPG)
 
 ### Risk Identification Chart 
 
@@ -17,7 +15,7 @@ The image below is WBS and Gantt Chart of our project:
 
 ### Responsibility Assignment Matrices (RAM)
 
-<img src="img/RAM.jpg" width="100%">
+![RAM](https://github.com/Sham0106/Movie-Recommendation-System-Project-using-ML/blob/main/Project%20Report/img/RAM.jpg)
 
 ### Team Members Roles and Responsibilities 
 
