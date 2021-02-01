@@ -1,7 +1,5 @@
 # A. DEFINING THE PROJECT
-#### Project Summary:
-In the era of technology, the recommendation system has made finding the things easy that we need. Movie recommendation system's aim is to helping movie enthusiasts by suggesting what movie to watch without having to go through the long process of choosing from a large set of movies which go up to thousands and millions that is time consuming and confusing. Our aim is to reduce the human effort by suggesting movies based on the user’s interests. Additionally, nowadays the modern technologies like machine learning and deep learning plays a vital role in the process flexible technologies for day to day operations. In this project, we developed movie recommendation system by using machine learning.  This system is based on a collaborative approach, computes the connection between different clients and relying upon their ratings, prescribes movies to others who have similar tastes, subsequently allowing users to explore more. It is a web application that allows users to rate movies as well as recommends them appropriate movies based on other's ratings.
-
+## Project Summary
 #### Customer:
 1.  Harman Sdn. Bhd
 
@@ -20,14 +18,14 @@ Movie Recommendation System using Machine Learning
 
 # B. PLANNING THE PROJECT
 
-### Project Management Life Cycle 
+## Project Management Life Cycle 
 Gantt Chart is used to represent the Project Management Life Cycle. For our AI project, we used Microsoft Excel to illustrate a Gantt Chart.
 
 The image below is WBS and Gantt Chart of our project:
 ![WBS](https://github.com/Sham0106/Movie-Recommendation-System-Project-using-ML/blob/main/Project%20Report/img/wbs.jpg)
 ![GANTTCHART](https://github.com/Sham0106/Movie-Recommendation-System-Project-using-ML/blob/main/Project%20Report/img/ganttchart.JPG)
 
-### Risk Identification Chart 
+## Risk Identification Chart 
 
 | Control Element | What is likely to go wrong? | How and when will I know? | What will I do about it? |
 |-----|------|-------|-----|
@@ -35,11 +33,11 @@ The image below is WBS and Gantt Chart of our project:
 |Cost|The project cost will exceeds the budget.|The project cost will increase when the budget not planned well or took longer time to complete the project. Usually, it will be happen during project implementation. | Monitor the progress and keep stakeholders updated. 
 |Time| The project not completed on time. |The project might be delay if goals and objectives are unclear.| Makes sure every team member fully understandS their daily job duties and distractions are not allowed to destroy project timelines.|
 
-### Responsibility Assignment Matrices (RAM)
+## Responsibility Assignment Matrices (RAM)
 
 ![RAM](https://github.com/Sham0106/Movie-Recommendation-System-Project-using-ML/blob/main/Project%20Report/img/RAM.jpg)
 
-### Team Members Roles and Responsibilities 
+## Team Members Roles and Responsibilities 
 
 1. SHAMHINIDEVI JAYA BALAN 
 
@@ -115,16 +113,25 @@ The image below is WBS and Gantt Chart of our project:
 
 # E. COMPLETING THE PROJECT
 
-### Closing Checklist 
+_### Closing Checklist _
 
-#### [i. Customer Acceptance Form](https://github.com/Sham0106/Movie-Recommendation-System-Project-using-ML/blob/main/Project%20Report/img/CustomerAcceptance.jpg)
+## i. Customer Acceptance Form 
 
-#### [ii. Lesson-Learned Form 1](https://github.com/Sham0106/Movie-Recommendation-System-Project-using-ML/blob/main/Project%20Report/img/LessonsLearned.jpg)
-####[ii. Lesson-Learned Form 2](https://github.com/Sham0106/Movie-Recommendation-System-Project-using-ML/blob/main/Project%20Report/img/LessonsLearned1.jpg)
+![C](https://github.com/Sham0106/Movie-Recommendation-System-Project-using-ML/blob/main/Project%20Report/img/CustomerAcceptance.jpg)
 
-#### [iii. Final Project Report](https://github.com/Sham0106/Movie-Recommendation-System-Project-using-ML/blob/main/Project%20Report/img/report.jpg)
+## ii. Lessons-Learned Form
 
-#### [iv. Close Contract](https://github.com/Sham0106/Movie-Recommendation-System-Project-using-ML/blob/main/Project%20Report/img/closecontract1.jpg)
+![L](https://github.com/Sham0106/Movie-Recommendation-System-Project-using-ML/blob/main/Project%20Report/img/LessonsLearned.jpg)
+![L1](https://github.com/Sham0106/Movie-Recommendation-System-Project-using-ML/blob/main/Project%20Report/img/LessonsLearned1.jpg)
+
+## iii. Final Project Report
+
+![R](https://github.com/Sham0106/Movie-Recommendation-System-Project-using-ML/blob/main/Project%20Report/img/report.jpg)
+
+## iv. Close Contract
+
+![CC](https://github.com/Sham0106/Movie-Recommendation-System-Project-using-ML/blob/main/Project%20Report/img/closecontract1.jpg)
+
 
 # F. PROJECT PRESENTATION
 
