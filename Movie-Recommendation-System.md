@@ -99,6 +99,9 @@ The image below is WBS and Gantt Chart of our project:
 ![R](https://github.com/Sham0106/Movie-Recommendation-System-Project-using-ML/blob/main/Project%20Report/img/rating.JPG)
 
 ## **Project Coding**
+
+### [Project Code ](https://github.com/Sham0106/Movie-Recommendation-System-Project-using-ML/tree/main/Project%20Coding)☚ _Please click on the link to view coding file_
+
 ![1](https://github.com/Sham0106/Movie-Recommendation-System-Project-using-ML/blob/main/Project%20Report/img/1.JPG)
 <br><br>
 ![2](https://github.com/Sham0106/Movie-Recommendation-System-Project-using-ML/blob/main/Project%20Report/img/2.JPG)
